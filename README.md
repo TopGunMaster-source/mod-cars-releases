@@ -4,7 +4,7 @@ Extra cars for Burnout Paradise Remastered (PC, EA app or Steam): a **Mod Cars**
 picker with Sponsor Cars, Dev Cars and Traffic Cars, plus a **DLC Cars** row. No stock car is replaced, and
 every car is owned automatically, with no save editing.
 
-**Current version: Paint Shop** (Mod Cars Manager 2.0.1, Mod Cars Pack v1.5.1)
+**Current version: Paint Shop**: Mod Cars Manager 2.0.1, which includes Mod Cars Pack v1.5.1. The Manager is the main way to get and use Mod Cars.
 
 **[Download the latest release](https://github.com/TopGunMaster-source/mod-cars-releases/releases/latest)**
 
@@ -13,7 +13,7 @@ every car is owned automatically, with no save editing.
 | File | For |
 |---|---|
 | **Mod Cars Manager 2.0.1 Setup.exe** | Most players. A Windows app that sets up the mod loader and Protection, installs the car packs safely with undo, and adds paint, colours, boost and hover per car. |
-| **Mod Cars Pack v1.5.1.zip** | Doing it by hand: the menu files, ModCarsKit and the 3 car packs. Instructions are in its README.txt. |
+| **Mod Cars Pack v1.5.1.zip** | Advanced, doing it by hand without the Manager: the menu files, ModCarsKit and the 3 car packs. Instructions are in its README.txt. |
 
 ## Requirements
 
