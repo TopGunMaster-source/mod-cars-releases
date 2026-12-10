@@ -4,7 +4,7 @@ Extra cars for Burnout Paradise Remastered (PC, EA app or Steam): a **Mod Cars**
 picker with Sponsor Cars, Dev Cars and Traffic Cars, plus a **DLC Cars** row. No stock car is replaced, and
 every car is owned automatically, with no save editing.
 
-**Current version: Paint Shop**: Mod Cars Manager 2.0.1, which includes Mod Cars Pack v1.5.1. The Manager is the main way to get and use Mod Cars.
+**Current version: Maps and Stats**: Mod Cars Manager 2.1.0, which includes Mod Cars Pack v1.5.1. The Manager is the main way to get and use Mod Cars.
 
 **[Download the latest release](https://github.com/TopGunMaster-source/mod-cars-releases/releases/latest)**
 
@@ -12,7 +12,7 @@ every car is owned automatically, with no save editing.
 
 | File | For |
 |---|---|
-| **Mod Cars Manager 2.0.1 Setup.exe** | Most players. A Windows app that sets up the mod loader and Protection, installs the car packs safely with undo, and adds paint, colours, boost and hover per car. |
+| **Mod Cars Manager 2.1.0 Setup.exe** | Most players. A Windows app that sets up the mod loader and Protection, installs the car packs safely with undo, adds paint, colours, boost and hover per car, and shows the game's map and your licence stats. |
 | **Mod Cars Pack v1.5.1.zip** | Advanced, doing it by hand without the Manager: the menu files, ModCarsKit and the 3 car packs. Instructions are in its README.txt. |
 
 ## Requirements
@@ -25,7 +25,7 @@ every car is owned automatically, with no save editing.
 ## Install with the Manager
 
 1. Close the game.
-2. Run **Mod Cars Manager 2.0.1 Setup.exe**. Windows may warn because the installer isn't code-signed: click
+2. Run **Mod Cars Manager 2.1.0 Setup.exe**. Windows may warn because the installer isn't code-signed: click
    **More info**, then **Run anyway**.
 3. In the app's **Setup** tab, click **Get the official files** if anything is missing.
 4. In **Car packs**, click **Install...** on each pack.
@@ -36,7 +36,7 @@ every car is owned automatically, with no save editing.
 SHA-256 fingerprints (PowerShell: `Get-FileHash "<file>"`):
 
 ```
-94608465c5494890206ddd2f444385c4b1299d8688cd22b170bd4bc38269fe6f  Mod Cars Manager 2.0.1 Setup.exe
+6568d2f12605b2544e1ab1a3e48f9a6fc4f805134e525ea8f1e845e1a5516c40  Mod Cars Manager 2.1.0 Setup.exe
 8636ebd686c8af8a36dca00989331e8e560f9d808d03e99b3e9ab0cea602d2af  Mod Cars Pack v1.5.1.zip
 ```
 
