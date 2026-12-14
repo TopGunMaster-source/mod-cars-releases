@@ -47,5 +47,5 @@ Guides, troubleshooting and patch notes are on the **[Lazuli Interactive website
 
 ## Credits and licence
 
-A **[Lazuli Interactive](https://lazuli-interactive.github.io)** project, built by **TopGunMaster** and **Maul**. Uses matty-ross's Mod Manager + Protection (GPL-3.0) and Bo98's mod
+A **[Lazuli Interactive](https://lazuli-interactive.github.io)** project. Mod Cars by **TopGunMaster**; Mod Cars Manager by **TopGunMaster** and **Maul**. Uses matty-ross's Mod Manager + Protection (GPL-3.0) and Bo98's mod
 loader. Mod Cars is licensed under GPL-3.0 (see [LICENSE](LICENSE)); the source code is available on request.
