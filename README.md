@@ -40,7 +40,12 @@ SHA-256 fingerprints (PowerShell: `Get-FileHash "<file>"`):
 8636ebd686c8af8a36dca00989331e8e560f9d808d03e99b3e9ab0cea602d2af  Mod Cars Pack v1.5.1.zip
 ```
 
+## Help and guides
+
+Guides, troubleshooting and patch notes are on the **[Lazuli Interactive website](https://lazuli-interactive.github.io)** 
+(Garage Docs tab). Questions and bug reports: **[Discord](https://discord.gg/49hXwj5gVG)**.
+
 ## Credits and licence
 
-Built by **TopGunMaster** and **Maul**. Uses matty-ross's Mod Manager + Protection (GPL-3.0) and Bo98's mod
+A **[Lazuli Interactive](https://lazuli-interactive.github.io)** project, built by **TopGunMaster** and **Maul**. Uses matty-ross's Mod Manager + Protection (GPL-3.0) and Bo98's mod
 loader. Mod Cars is licensed under GPL-3.0 (see [LICENSE](LICENSE)); the source code is available on request.
