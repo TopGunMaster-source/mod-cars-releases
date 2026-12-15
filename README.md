@@ -48,4 +48,4 @@ Guides, troubleshooting and patch notes are on the **[Lazuli Interactive website
 ## Credits and licence
 
 A **[Lazuli Interactive](https://lazuli-interactive.github.io)** project. Mod Cars by **TopGunMaster**; Mod Cars Manager by **TopGunMaster** and **Maul**. Uses matty-ross's Mod Manager + Protection (GPL-3.0) and Bo98's mod
-loader. Mod Cars is licensed under GPL-3.0 (see [LICENSE](LICENSE)); the source code is available on request.
+loader. Mod Cars is licensed under GPL-3.0 (see [LICENSE](LICENSE)). The source code is free to anyone who has a copy: join our [Discord](https://discord.gg/49hXwj5gVG), ask for TopGunMaster in #mod-cars-help, and say which program and version you have. Burnout Paradise game files belong to Electronic Arts and aren't covered by this licence.
