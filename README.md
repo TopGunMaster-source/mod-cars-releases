@@ -4,7 +4,7 @@ Extra cars for Burnout Paradise Remastered (PC, EA app or Steam): a **Mod Cars**
 picker with Sponsor Cars, Dev Cars and Traffic Cars, plus a **DLC Cars** row. No stock car is replaced, and
 every car is owned automatically, with no save editing.
 
-**Current version: Patreon Link Fix**: Mod Cars Manager 2.1.6, which includes Mod Cars Pack v1.5.1. The Manager is the main way to get and use Mod Cars.
+**Current version: Road Works**: Mod Cars Manager 2.1.7, which includes Mod Cars Pack v1.5.2. The Manager is the main way to get and use Mod Cars.
 
 **[Download the latest release](https://github.com/TopGunMaster-source/mod-cars-releases/releases/latest)**
 
@@ -12,8 +12,8 @@ every car is owned automatically, with no save editing.
 
 | File | For |
 |---|---|
-| **Mod Cars Manager 2.1.6 Setup.exe** | Most players. A Windows app that sets up the mod loader and Protection, installs the car packs safely with undo, adds paint, colours, boost and hover per car, and shows the game's map and your licence stats. |
-| **Mod Cars Pack v1.5.1.zip** | Advanced, doing it by hand without the Manager: the menu files, ModCarsKit and the 3 car packs. Instructions are in its README.txt. |
+| **Mod Cars Manager 2.1.7 Setup.exe** | Most players. A Windows app that sets up the mod loader and Protection, installs the car packs safely with undo, adds paint, colours, boost and hover per car, and shows the game's map and your licence stats. |
+| **Mod Cars Pack v1.5.2.zip** | Advanced, doing it by hand without the Manager: the menu files, ModCarsKit and the 3 car packs. Instructions are in its README.txt. |
 
 ## Requirements
 
@@ -25,7 +25,7 @@ every car is owned automatically, with no save editing.
 ## Install with the Manager
 
 1. Close the game.
-2. Run **Mod Cars Manager 2.1.6 Setup.exe**. Windows may warn because the installer isn't code-signed: click
+2. Run **Mod Cars Manager 2.1.7 Setup.exe**. Windows may warn because the installer isn't code-signed: click
    **More info**, then **Run anyway**.
 3. In the app's **Setup** tab, click **Get the official files** if anything is missing.
 4. In **Car packs**, click **Install...** on each pack.
@@ -36,8 +36,8 @@ every car is owned automatically, with no save editing.
 SHA-256 fingerprints (PowerShell: `Get-FileHash "<file>"`):
 
 ```
-5605f974d902016a5ea7d14f9d6a8e4fe867c6ab32e0a9046a8e7c0c8e50458b  Mod Cars Manager 2.1.6 Setup.exe
-8636ebd686c8af8a36dca00989331e8e560f9d808d03e99b3e9ab0cea602d2af  Mod Cars Pack v1.5.1.zip
+5e403d62c88fd46fe547501e9e6b5858b8da3ceca10135a29878dedd27e8e38a  Mod Cars Manager 2.1.7 Setup.exe
+842f0521e77c568563a7872b27ee259f428b1e1e2bd8592f05fc5b74323c0271  Mod Cars Pack v1.5.2.zip
 ```
 
 ## Help and guides
@@ -48,4 +48,4 @@ Guides, troubleshooting and patch notes are on the **[Lazuli Interactive website
 ## Credits and licence
 
 A **[Lazuli Interactive](https://lazuli-interactive.github.io)** project. Mod Cars by **TopGunMaster**; Mod Cars Manager by **TopGunMaster** and **Maul**. Uses matty-ross's Mod Manager + Protection (GPL-3.0) and Bo98's mod
-loader. Mod Cars is licensed under GPL-3.0 (see [LICENSE](LICENSE)). The source code is free to anyone who has a copy: join our [Discord](https://discord.gg/49hXwj5gVG), ask for TopGunMaster in #mod-cars-help, and say which program and version you have. Burnout Paradise game files belong to Electronic Arts and aren't covered by this licence.
+loader. From Mod Cars Manager 2.1.7 and Mod Cars Pack v1.5.2 on, Mod Cars is licensed under the PolyForm Noncommercial License 1.0.0 (see [LICENSE](LICENSE)): use, share and change it for free, but don't sell it, and pass on the licence and credits. Earlier versions stay under [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html). The source code of every version is free to anyone who has a copy: join our [Discord](https://discord.gg/49hXwj5gVG), ask for TopGunMaster in #mod-cars-help, and say which program and version you have. Burnout Paradise game files belong to Electronic Arts and aren't covered by this licence.
